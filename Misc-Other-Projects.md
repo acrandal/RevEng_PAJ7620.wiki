@@ -9,6 +9,14 @@ DFRobot Driver: [https://github.com/DFRobot/DFRobot_Gesture](https://github.com/
 
 ***
 
+Elecrow driver?
+
+[https://www.elecrow.com/wiki/images/7/72/Paj7620.zip](https://www.elecrow.com/wiki/images/7/72/Paj7620.zip)
+
+* NOPE! It's the seeed driver again
+
+***
+
 This project howto controls an RGB matrix with the DFRobot gesture sensor
 * DFRobot_Gesture.h
 
@@ -35,3 +43,9 @@ Project Hub project driving an LCD with gesture strings
 
 ***
 
+PAJ7620 on an ESP8266 demo
+
+* Says it has cursor mode
+* Elecrow driver?
+
+[http://www.esp8266learning.com/paj7620-gesture-sensor-and-esp8266.php](http://www.esp8266learning.com/paj7620-gesture-sensor-and-esp8266.php)
