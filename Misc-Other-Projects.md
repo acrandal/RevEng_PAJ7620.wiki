@@ -62,3 +62,11 @@ General howto guide on Rootsaid.com
 * Barely shows anything other some links and how to wire it to a Wemod D1 mini
 
 [https://rootsaid.com/arduino-gesture-sensor-paj7620/](https://rootsaid.com/arduino-gesture-sensor-paj7620/)
+
+***
+
+Keyestudio - sells hardware breakout
+* ships Seeed driver
+* KS0458 Sensor module
+
+[https://wiki.keyestudio.com/KS0458_Keyestudio_PAJ7620_Gesture_Recognition_Sensor_Module](https://wiki.keyestudio.com/KS0458_Keyestudio_PAJ7620_Gesture_Recognition_Sensor_Module)
