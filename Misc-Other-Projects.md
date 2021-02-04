@@ -48,6 +48,17 @@ Project Hub project driving an LCD with gesture strings
 PAJ7620 on an ESP8266 demo
 
 * Says it has cursor mode
-* Elecrow driver?
+* Elecrow driver? (nope, just the Seeed one)
 
 [http://www.esp8266learning.com/paj7620-gesture-sensor-and-esp8266.php](http://www.esp8266learning.com/paj7620-gesture-sensor-and-esp8266.php)
+
+***
+
+General howto guide on Rootsaid.com
+
+* Mentions "gaming mode" - never uses it
+* links to v0.8 of the datasheet
+* Links to elcrow zip file (seeed driver)
+* Barely shows anything other some links and how to wire it to a Wemod D1 mini
+
+[https://rootsaid.com/arduino-gesture-sensor-paj7620/](https://rootsaid.com/arduino-gesture-sensor-paj7620/)
