@@ -1,5 +1,21 @@
 Reference for other projects with drivers, use cases, and notes
 
+***
+
+DFRobot Driver: [https://github.com/DFRobot/DFRobot_Gesture](https://github.com/DFRobot/DFRobot_Gesture)
+
+* Uses a C++ object, but only barely
+* "Driver" is little more than some sugar on a couple of I2C calls and a raw bit decoder on gestures
+
+***
+
+This project howto controls an RGB matrix with the DFRobot gesture sensor
+* DFRobot_Gesture.h
+
+[https://create.arduino.cc/projecthub/H0meMadeGarbage/led-controlled-by-3d-gesture-sensor-60ab8a?ref=similar&ref_id=163801&offset=5](https://create.arduino.cc/projecthub/H0meMadeGarbage/led-controlled-by-3d-gesture-sensor-60ab8a?ref=similar&ref_id=163801&offset=5)
+
+***
+
 Tasmota IoT/MQTT driver/bridge
 * They use cursor mode for "corner mode" and "PIN mode"
 * proximity mode for a distance estimation
