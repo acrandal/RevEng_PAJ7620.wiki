@@ -37,7 +37,9 @@ Project Hub project driving an LCD with gesture strings
 * Mentions "near" and "far" modes!
 `Near, which is on 5-15 cm distance with 60° angle`
 `Far, on 15-30 cm distance with 30° angle`
+* LIES! No actual code for near and far modes. It's just the Seeed driver again.
 * Uses the Seeed driver
+* Does call it "anti-clockwise" :-)
 
 [https://create.arduino.cc/projecthub/SurtrTech/hand-gesture-recognition-sensor-paj7620-9be62f](https://create.arduino.cc/projecthub/SurtrTech/hand-gesture-recognition-sensor-paj7620-9be62f)
 
