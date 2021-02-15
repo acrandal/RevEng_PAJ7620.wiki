@@ -40,3 +40,16 @@ The "center" of the object in view can be polled.
 It seems to be working just fine in gesture mode. I don't think I can control the resolution like I can in cursor mode, but there it is.
 
 The coordinates follow the default gesture coordinates, so X is inverted. That means it's 0 on the right.
+
+***
+
+### Get Object Velocity X & Y ###
+
+There's registers to read out an object's X & Y velocities. Not sure how they work yet.
+
+- Bank 0 - 0xC3 & 0xC4 - [11:0] - ObjectVelX
+- Bank 0 - 0xC5 & 0xC6 - [11:0] - ObjectVelY
+
+Bit #11 is definitely a sign bit.
+
+The values seem to react to the velocity of an object, but I'm not able to get reasonable values for various movements. The registers also stay loaded with values when the object leaves view. I've created API calls for a filtered (normal) call, and a _raw() version for just pulling the registers. I use a new isObjectInView() interface to filter out definitely bad velocity values.
