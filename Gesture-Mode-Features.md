@@ -14,7 +14,7 @@ Important: the wave interrupt will not be thrown until the person *stops* waving
 
 Bank 0 - 0xB8 - [7:0] - "NoObjectCount"
 
-Counts a number of ticks since there was no object in view. Register mentioned in v1.0 datasheet. A "tick" is around 7.28ms, experimentally derived in "normal" speed (didn't try game mode where the R_IDLE time is set faster).
+Counts a number of ticks since there was no object in view. Register mentioned in v1.0 datasheet. A "tick" is around 7.28ms, experimentally derived in "normal" speed and 4.1ms in "game" mode.
 
 Exposed in API as: int getNoObjectCount();
 
