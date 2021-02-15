@@ -12,7 +12,7 @@ Reference materials for the PAJ7620U2 (and F2) device can be found here.
 
 This is (mostly) in Chinese, but it does have a few points of clarity for some registers:
 
-[Alientek ATK-PAJ7620](https://raw.githubusercontent.com/wiki/acrandal/RevEng_PAJ7620/files/PAJ7620u2UserHelp.pdf)
+[Alientek ATK-PAJ7620](https://github.com/Lishaoyin/Project_PAJ7620/blob/master/HANDBOOK/PAJ7620u2UserHelp.pdf)
 
 
 ### Game Mode ###
