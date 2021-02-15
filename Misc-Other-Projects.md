@@ -9,6 +9,18 @@ DFRobot Driver: [https://github.com/DFRobot/DFRobot_Gesture](https://github.com/
 
 ***
 
+Alientek / Lishaoyin Project:
+
+[https://github.com/Lishaoyin/Project_PAJ7620/tree/master/SYSTEM](https://github.com/Lishaoyin/Project_PAJ7620/tree/master/SYSTEM)
+
+7620 source code:
+
+[https://github.com/Lishaoyin/Project_PAJ7620/tree/master/HARDWARE/PAJ7620](https://github.com/Lishaoyin/Project_PAJ7620/tree/master/HARDWARE/PAJ7620)
+
+Does implement proximity mode - looks like they had the v0.8 datasheet.
+
+***
+
 Elecrow driver?
 
 [https://www.elecrow.com/wiki/images/7/72/Paj7620.zip](https://www.elecrow.com/wiki/images/7/72/Paj7620.zip)
@@ -70,3 +82,11 @@ Keyestudio - sells hardware breakout
 * KS0458 Sensor module
 
 [https://wiki.keyestudio.com/KS0458_Keyestudio_PAJ7620_Gesture_Recognition_Sensor_Module](https://wiki.keyestudio.com/KS0458_Keyestudio_PAJ7620_Gesture_Recognition_Sensor_Module)
+
+***
+
+Jaycar "Hand Gesture Sensor for Arduino"
+
+[https://www.jaycar.com.au/hand-gesture-sensor-module-for-arduino/p/XC3742](https://www.jaycar.com.au/hand-gesture-sensor-module-for-arduino/p/XC3742)
+
+Uses Seeed driver.
