@@ -38,6 +38,7 @@ The "center" of the object in view can be polled.
 - Bank 0 - 0xAE & 0xAF - [12:0] - ObjectCenterY
 
 It seems to be working just fine in gesture mode. I don't think I can control the resolution like I can in cursor mode, but there it is.
+The other biggie is that cursor mode has clamping on the edges of the field of view. That gives the user a larger region to rest at min/max values while gesture mode doesn't have that feature built in.
 
 The coordinates follow the default gesture coordinates, so X is inverted. That means it's 0 on the right.
 
