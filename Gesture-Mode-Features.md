@@ -27,3 +27,14 @@ Bank 0 - 0xB9 - [7:0] - "NoMotionCount"
 Counts a number of ticks since an object in view was moving. No definition of "moving" available, but likely some threshold on quantity of changes in pixels.
 
 Errata: Returns a value in range 0..12 instead of 0..255. My code seems fine, so I'm not sure why it caps out at 12 (0x0C).
+
+***
+
+### Get Object Center X & Y ###
+
+The "center" of the object in view can be polled.
+
+- Bank 0 - 0xAC & 0xAD - [12:0] - ObjectCenterX
+- Bank 0 - 0xAE & 0xAF - [12:0] - ObjectCenterY
+
+It seems to be working just fine in gesture mode. I don't think I can control the resolution like I can in cursor mode, but there it is.
