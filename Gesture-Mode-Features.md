@@ -46,11 +46,13 @@ The coordinates follow the default gesture coordinates, so X is inverted. That m
 
 ### Get Object Velocity X & Y ###
 
-There's registers to read out an object's X & Y velocities. Not sure how they work yet.
+There's registers to read out an object's X & Y velocities.
 
 - Bank 0 - 0xC3 & 0xC4 - [11:0] - ObjectVelX
 - Bank 0 - 0xC5 & 0xC6 - [11:0] - ObjectVelY
 
-Bit #11 is definitely a sign bit.
+getObjectVelX() and getObjectVelY()
 
-The values seem to react to the velocity of an object, but I'm not able to get reasonable values for various movements. The registers also stay loaded with values when the object leaves view. I've created API calls for a filtered (normal) call, and a _raw() version for just pulling the registers. I use a new isObjectInView() interface to filter out definitely bad velocity values.
+Return values between -63 and +63. This is because only the LSB [6..0] return the data values. Bits [11..7] are all 0 for positive direction velocity and all 1's for negative direction velocities. Bits [15..12] are unused.
+
+The registers also stay loaded with values when the object leaves view (sometimes). I've created API calls for a filtered (normal) call, and a _raw() version for just pulling the registers. I use a new isObjectInView() interface to filter out definitely bad velocity values.
